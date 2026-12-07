@@ -26,7 +26,7 @@ I'm a **Full Stack Developer** from Pune, India, passionate about building usefu
 
 - 🔭 Currently building **full-stack applications and developer tools**
 - 🌱 Currently learning **Advanced Backend Architecture & System Design**
-- 🧠 Practicing **DSA : DATA STRUCTURES AND ALGORITHMS**
+- 🧠 Practicing **DSA & Competitive Programming**
 - 👯 Looking to collaborate on **Open-Source Full Stack Projects**
 - 🎯 Interested in **Backend Development, Scalable Systems & Problem Solving**
 - 🎤 **GDGC DSA-CP Lead**
