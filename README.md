@@ -47,7 +47,7 @@ I'm a **Full Stack Developer** from Pune, India, passionate about building usefu
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind" />
-  <img src="https://cdn.simpleicons.org/shadcnui/000000" height="48" />
+  <img src="https://cdn.simpleicons.org/shadcnui/000000" height="46" />
 </p>
 
 ### Backend & Databases
