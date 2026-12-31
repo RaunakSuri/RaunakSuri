@@ -60,6 +60,7 @@ I'm a **Full Stack Developer** from Pune, India, passionate about building usefu
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode" />
+  <img src="https://raw.githubusercontent.com/rangav/thunder-client/master/images/icon.png" height="44" width="44" alt="Thunder Client" />
 </p>
 
 ---
