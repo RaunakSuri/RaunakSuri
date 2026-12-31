@@ -60,8 +60,9 @@ I'm a **Full Stack Developer** from Pune, India, passionate about building usefu
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode" />
-  <img src="YOUR_THUNDER_CLIENT_ICON_URL" height="48" width="48"
-       alt="Thunder Client" style="margin-left: 8px;" />
+  <img src="https://raw.githubusercontent.com/thunderclient/thunder-client-support/main/images/thunder-icon.png"
+       height="48" width="48" alt="Thunder Client"
+       style="margin-left: 8px;" />
 </p>
 
 ---
